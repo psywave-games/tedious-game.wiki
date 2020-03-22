@@ -37,9 +37,8 @@ Tecla | Descrição |
 `[D]` `[→]` | Movimentar Direita | 
 `[ESPACO]` | Movimentar Pulo | 
 `[SHIFT]` | Movimentar Corrida | 
-`[Q]` `[E]` | Alterar Interação Principal | 
-`[F]` | Interação Principal |
-`[G]` | Interação Secundária |
+`[Q]` `[E]` | Alterar Interação | 
+`[F]` `[ENTER]` | Interação Principal |
 
 
 
