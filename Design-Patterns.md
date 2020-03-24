@@ -9,7 +9,8 @@ não entrando em conflito recursos distintos
 ### Estados do Jogo ###
 Constante | Descrição | 
 --------- | :-------- |
-`fsm_game.lang` | Seleção de Idioma | 	
+`fsm_game.lang` | Seleção de Idioma | 
+`fsm_game.warn` | Cena de [Aviso do Conteúdo](Importante) | 	
 `fsm_game.intro` | Cena de Introdução | 									
 `fsm_game.menuMain` | Menu Principal/Pause|							
 `fsm_game.menuOptions` | Menu de Opções |							
@@ -45,4 +46,7 @@ Classe |  Descrição |
 `obj_input` | controle de entradas | 
 `obj_player` | acesso ao jogador | 
 `obj_interface` | controle de GUI/Cameras | 
+`obj_render` | controle de renderização | 
+
+## FlyWheight ##
 
