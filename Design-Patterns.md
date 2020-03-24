@@ -36,6 +36,9 @@ Constante | Descrição |
 `fsm_obj.running` | Móvel está interagindo |
 `fsm_obj.broken` | Móvel está quebrado | 
 
+## Memento ##
+esse padrão comportamental permite restaurar estado de maquina anterior mantendo histórico a cada mudança, foi bem empregado no acesso de menus e afins do estado de maquina do próprio jogo.
+
 ## Singleton ##
 O padrão criacional singleton permite com que uma e apenas uma instancia seja criada para objetos criticos para o funcionamento do game, mantendo um ponto de acesso global compartilhando os recursos com suas depedencias
 
@@ -48,5 +51,4 @@ Classe |  Descrição |
 `obj_interface` | controle de GUI/Cameras | 
 `obj_render` | controle de renderização | 
 
-## FlyWheight ##
 
