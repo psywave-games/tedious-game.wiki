@@ -40,15 +40,15 @@ Tecla | Descrição |
 `[Q]` `[E]` | Alterar Interação | 
 `[F]` `[ENTER]` | Interação Principal |
 
-### Eventos Locais ###
+## Eventos Locais ##
 Constante | Valor | Descrição | 
 --------- | ----- | :-------- |
-`ev_init | 0 | Iniciar Objeto
+`ev_init` | 0 | Iniciar Objeto
 `ev_interact_use` | 1 | Iniciar Interação |
 `ev_interact_down` | 2 | Desfazer Interação |
 `ev_interact_switch` | 3 | Alterar Interação |
 `ev_interact_message` | 4 | Menssagem Interação |
-<br> | 5 | |
+`ev_interact_broken` | 5 | Quebrar Interação |
 <br> | 6 | |
 <br> | 7 | |
 <br> | 8 | |
@@ -59,6 +59,15 @@ Constante | Valor | Descrição |
 <br> | 13 | |
 <br> | 14 | |
 `ev_game_start` | 15 | Iniciar jogo |
+
+## Mundo do jogo ##
+limites e valores impostos ao funcionamento do mapa do jogo
+
+Constante | Valor | Descrição | 
+--------- | ----- | :-------- |
+`word.slop` |  -1 | Empurrado em px pelo chão por step |
+`word.limit_left` |  10 | Limite do mapa esquerda | 
+`word.limit_right` | 502 | Limite do mapa direita |
 
 ## Texos do Jogo ##
 menssagens internacinalizadas no jogo em dois idiomas (Português/Inglês)
@@ -72,6 +81,8 @@ Constante | Português | Inglês |
 `menu_lang` | Idioma: | Language: |
 `menu_video` | Graficos | Graphics |
 `menu_audio` | Audio | Sound |
+`warn_title` | A V I S O | W A R N I N G
+`warn_text` | Este jogo contem conteudo sensivel que algumas pessoas podem achar ofensivo ou perturbador. A producao nao e uma proposta de incentivo ao suicidio, mas uma oportunidade de valorizar a vida. Se precisar de ajuda, procure por atendimento ligando para o Centro de Valorizacao da Vida no Brasil no numero +55 188, ou utilize a linha internacional para Valorizacao da Vida +1 514 333 8823. | This game contains sensitive content which some people may find offensive or disturbing. The production is not a proposal for encourage suicide, but an opportunity to value life. If you need help call to the Brazilian Hot Line of Life Valorize Center at +55 188, or International Hot Line at NUMBER +1 514 333 8823. | 
 `back` | Voltar | Return |
 `video_palete` | Paleta | Pallete: |
 `video_ratio` | Janela: | Ratio: |
