@@ -40,6 +40,17 @@ Tecla | Descrição |
 `[Q]` `[E]` | Alterar Interação | 
 `[F]` `[ENTER]` | Interação Principal |
 
+### Game Over ###
+Tecla | Descrição | 
+----- | :-------- | 
+`[ENTER]` | Ir para os créditos |
+
+### Creditos ###
+Tecla | Descrição | 
+----- | :-------- | 
+`[ESC]` | Seleção Menu Principal |
+`[ENTER]` | Avançar mais rapido |
+
 ## Eventos Locais ##
 Constante | Valor | Descrição | 
 --------- | ----- | :-------- |
