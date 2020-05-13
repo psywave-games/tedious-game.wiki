@@ -1,4 +1,4 @@
-# Depuration Mode #
+# depuration mode #
 
 set integer value of `mode_debug` in `obj_framework_render` object to use depuration mode in the game, use development console for this pressing <kbd>F1</kbd>
 
