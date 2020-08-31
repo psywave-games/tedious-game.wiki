@@ -7,6 +7,5 @@ set integer value of `mode_debug` in `obj_framework_render` object to use depura
 | `1` | Mob collision |
 | `2` | Player skeleton | 
 | `4` | Player looking |
-| `8` | Mob state |
-| `16` | Mouse hover collision |
-| `32` | FPS and Load avarage |
+| `8` | Mouse hover collision |
+| `16` | FPS and Load avarage |
