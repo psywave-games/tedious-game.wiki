@@ -1,5 +1,3 @@
-values fixed defined in the game
-
 ## game controls ##
 
 ### Select Language ###
@@ -55,23 +53,3 @@ Keypad | Description |
 ----- | :-------- | 
 <kbd>ESC</kbd> | Select main menu |
 <kbd>ENTER</kbd> | Quickly |
-
-## Object User Events|Alarms ##
-Macro | Value | Description | 
---------- | ----- | :-------- |
-`ev_init` | `0` | game change state | 
-`ev_interact_use` | `1` | interact use |
-`ev_interact_down` | `2` | interact secondary use |
-`ev_interact_switch` | `3` | change interact |
-`ev_interact_message` | `4` | text interact |
-`ev_interact_broken` | `5` | when break mob |
-`ev_litestep` | `6` | light step callback |
-`ev_interact_using` | `7` | when using mob |
-`ev_interact_enter` | `8` | approached the mob |
-`ev_interact_exit` | `9` | away the mob |
-`ev_mygame_restart_pos` | `10` | before game restart |
-`ev_mygame_start_pos` | `11` | before game start |
-<br> | `12` | |
-<br> | `13` | |
-`ev_mygame_restart` | `14` | game restart |
-`ev_mygame_start` | `15` | game start |
